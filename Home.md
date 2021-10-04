@@ -1,4 +1,4 @@
-# * Welcome to the SDP3 wiki!
+# Welcome to the SDP3 wiki!
 
 1. I am a patient. I want to provide my physician with regular updates on my sugar test results, so he can monitor my health progress. I conduct these tests at home. My doctor has to be reported about the test results on a monthly basis to monitor my health progress. If my sugar test results indicate an imbalance, the doctor will call me for a visit. I want to receive this notification from my doctor in advance, so I can schedule my visit conveniently.
 
